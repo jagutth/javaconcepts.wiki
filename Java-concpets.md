@@ -23,3 +23,18 @@ In Java, abstraction is achieved using Abstract classes and interfaces.
 
 **Encapsulation**
 Encapsulation in Java is a mechanism for wrapping the data (variables) and code acting on the data (methods) together as a single unit. In encapsulation, the variables of a class will be hidden from other classes and can be accessed only through the methods of their current class. Therefore, it is also known as data hiding.
+
+
+**Data Types**
+Data types specify the size and type of values that a variable can hold. Java has two categories of data types: primitive and non-primitive.
+
+| Data Type | Size | Description |
+|-----------|------|-------------|
+| byte | 1 byte | Stores whole numbers from -128 to 127 |
+| short | 2 bytes | Stores whole numbers from -32,768 to 32,767 |
+| int | 4 bytes | Stores whole numbers from -2,147,483,648 to 2,147,483,647 |
+| long | 8 bytes | Stores whole numbers from -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807 |
+| float | 4 bytes | Stores fractional numbers with up to 7 decimal digits |
+| double | 8 bytes | Stores fractional numbers with up to 15 decimal digits |
+| boolean | 1 bit | Stores true or false values |
+| char | 2 bytes | Stores a single character or ASCII value |
